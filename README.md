@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Yogesh Solanki</h1>
 
-Frontend Developer with 1.5+ years of experience building responsive and user-friendly web applications. Passionate about clean UI, performance optimization, and modern web technologies.
+Frontend Developer with 2+ years of experience building responsive and user-friendly web applications. Passionate about clean UI, performance optimization, and modern web technologies.
 
 
 
